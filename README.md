@@ -63,7 +63,7 @@ Minh họa trường hợp nhập dữ liệu không hợp lệ hoặc để tr�
 
 Cho phép thay đổi tiêu đề và nội dung của ghi chú đã tồn tại. Sau khi lưu, thông tin được cập nhật trong danh sách.
 
-![05 - Chỉnh sửa ghi chú](images/05-chinh-sua-ghi-chu.png)
+<img src="images/08-expo-go-tren-dt.jpg" width="300">
 
 ### 4.6. Kiểm thử chức năng xóa ghi chú
 
