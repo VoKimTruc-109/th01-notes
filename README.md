@@ -39,7 +39,7 @@
 
 Hiển thị danh sách các ghi chú đã tạo. Người dùng có thể chọn một ghi chú để xem chi tiết hoặc thực hiện các thao tác quản lý.
 
-![01 - Danh sách ghi chú](images/01-danh-sach-ghi-chu.png)
+![01 - Danh sách ghi chú](images/01-danh-sach-ghi-chu.png.png)
 
 ### 4.2. Màn hình chi tiết ghi chú
 
@@ -75,7 +75,7 @@ Minh họa thao tác xóa một ghi chú không còn cần thiết khỏi danh s
 
 Sử dụng Expo Go để mở và kiểm tra ứng dụng trực tiếp trên thiết bị di động thông qua mã QR được cung cấp bởi Expo.
 
-![08 - Expo Go trên điện thoại](images/08-expo-go-tren-dt.png)
+![08 - Expo Go trên điện thoại](images/08-expo-go-tren-dt.jpg)
 
 ## 5. Hướng dẫn cài đặt và chạy chương trình
 
