@@ -63,7 +63,7 @@ Minh họa trường hợp nhập dữ liệu không hợp lệ hoặc để tr�
 
 Cho phép thay đổi tiêu đề và nội dung của ghi chú đã tồn tại. Sau khi lưu, thông tin được cập nhật trong danh sách.
 
-<img src="images/08-expo-go-tren-dt.jpg" width="300">
+![05 - Màn hình chỉnh sửa ghi chú](images/05-chinh-sua-ghi-chu.png)
 
 ### 4.6. Kiểm thử chức năng xóa ghi chú
 
@@ -75,7 +75,7 @@ Minh họa thao tác xóa một ghi chú không còn cần thiết khỏi danh s
 
 Sử dụng Expo Go để mở và kiểm tra ứng dụng trực tiếp trên thiết bị di động thông qua mã QR được cung cấp bởi Expo.
 
-![08 - Expo Go trên điện thoại](images/08-expo-go-tren-dt.jpg)
+<img src="images/08-expo-go-tren-dt.jpg" width="300">
 
 ## 5. Hướng dẫn cài đặt và chạy chương trình
 
